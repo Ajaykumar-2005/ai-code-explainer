@@ -1,0 +1,71 @@
+================================================================
+                    AI CODE EXPLAINER - PROJECT SUMMARY
+================================================================
+
+PROJECT TITLE: AI Code Explainer
+TYPE: Web Application (AI Tool)
+PLATFORM: Desktop Browser
+
+----------------------------------------------------------------
+FEATURES IMPLEMENTED
+----------------------------------------------------------------
+
+1. Code Analysis
+   - Multi-language (Python, JS, Java, C++, Go, Rust)
+   - 5 analysis types (Explain, Line-by-Line, Brief, Detailed, Complexity)
+
+2. AI Integration
+   - Groq API (Llama 3.1 8B model)
+   - Real-time responses
+   - Free tier API
+
+3. Database
+   - SQLite for history storage
+   - Stores code + results + timestamps
+   - View past analyses
+
+4. User Interface
+   - Streamlit framework
+   - Dark theme
+   - Simple dropdowns
+   - Clean layout
+
+----------------------------------------------------------------
+TECHNOLOGY STACK
+----------------------------------------------------------------
+- Python 3.12
+- Streamlit (UI)
+- Groq API (AI)
+- SQLite (Database)
+- Dotenv (Config)
+
+----------------------------------------------------------------
+HOW TO RUN
+----------------------------------------------------------------
+Method 1: Double-click run.bat
+
+Method 2: Terminal commands
+   cd "C:\Users\Ajay Kumar\OneDrive\Desktop\ai code explainer"
+   python -m streamlit run app.py
+
+Browser: http://localhost:8500
+
+----------------------------------------------------------------
+FILES CREATED
+----------------------------------------------------------------
+app.py        - Main Python application
+history.db   - SQLite database
+.env         - API key configuration
+run.bat      - Quick start script
+README.md    - Full documentation
+
+----------------------------------------------------------------
+SAMPLE OUTPUT
+----------------------------------------------------------------
+Input:  def hello(): print("Hello")
+Output: This Python function prints "Hello" to console...
+
+Input:  for i in range(10): print(i)
+Output: Loop prints 0-9, O(n) complexity...
+
+================================================================
